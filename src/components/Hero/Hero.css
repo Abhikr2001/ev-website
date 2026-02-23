@@ -1,0 +1,107 @@
+.hero{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 160px 20px 60px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  color: white;
+}
+
+/* ================= TEXT ================= */
+.hero-text p{
+  font-size: 88px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+/* ================= EXPLORE CTA ================= */
+.hero-explore{
+  margin-top: 40px;
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 28px;
+  background: white;
+  color: #222;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.hero-explore p{
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* ================= BOTTOM BAR ================= */
+.hero-dot-play{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ================= DOTS ================= */
+.hero-dots{
+  display: flex;
+  gap: 14px;
+  list-style: none;
+  padding: 10px 16px;
+  background: rgba(0, 0, 0, 0.35);
+  border-radius: 30px;
+  backdrop-filter: blur(6px);
+}
+
+.hero-dot{
+  width: 10px;
+  height: 10px;
+  background: #ffffff;
+  border-radius: 50%;
+  opacity: 0.6;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero-dot.orange{
+  opacity: 1;
+  background: orangered;
+  transform: scale(1.2);
+}
+
+/* ================= VIDEO BUTTON ================= */
+.hero-play{
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+}
+
+.hero-play img{
+  width: 40px;
+}
+
+.hero-play p{
+  font-size: 18px;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+  .hero{
+    padding-top: 120px;
+    text-align: center;
+  }
+
+  .hero-text p{
+    font-size: 42px;
+  }
+
+  .hero-explore{
+    margin: 30px auto;
+  }
+
+  .hero-dot-play{
+    flex-direction: column;
+    gap: 30px;
+  }
+}

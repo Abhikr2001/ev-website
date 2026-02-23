@@ -1,0 +1,39 @@
+.nav {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.nav-logo {
+  font-size: 36px;
+  font-weight: 600;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 50px;
+  list-style: none;
+  font-size: 18px;
+}
+
+.nav-contact {
+  padding: 8px 26px;
+  background: white;
+  color: #222;
+  border-radius: 40px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .nav-menu {
+    display: none;
+  }
+
+  .nav-logo {
+    font-size: 26px;
+  }
+}
