@@ -97,11 +97,18 @@
   }
 
   .hero-explore{
-    margin: 30px auto;
+    display:none;
   }
 
   .hero-dot-play{
     flex-direction: column;
     gap: 30px;
   }
+  .hero-explore p{
+    display:none;
+  }
+  .hero-explore img{
+    display:none;
+  }
+  
 }
